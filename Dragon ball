@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon dbz site.png" type="image/x-icon">
+    <title>Sayajins</title>
+</head>
+
+<body>
+  
+  
+    <h1>Todas as As Transformações do Son Goku</h1>
+
+ <hr>      
+
+<h2>Introdução</h2>
+ <ol>
+     <li>Uma imagem do personagem e sua transformação
+     <li>Logo abaixo sua Descrição de sua transformação
+     <li>Ainda em desenvolvimento
+ </ol>
+<hr>
+
+ <ul>
+    
+    <li>Falta css no site
+    <li>Falta ideias no site
+     <li>Falta javascript   
+
+
+
+</ul>
+
+<hr>
+
+<h3>Goku na sua forma base</h3>
+
+<img src="goku base 100.png" alt="goku forma normal">
+
+<p>Na sua forma base, Goku é um guerreiro Saiyajin de coração puro, criado na Terra. Mesmo sem transformações, ele demonstra força, velocidade e habilidades de combate impressionantes, fruto de anos de treinamento intenso com mestres lendários. Sua forma base representa sua essência: determinação, bondade e a busca constante por se superar.</p>
+
+<h3>Super Saiyajin (SSJ)</h3>
+
+<img src="goku sjj 1 100.png" alt="goku Sayajin 1">
+
+
+
+<p>O lendário Super Saiyajin é a primeira grande transformação de Goku. Com cabelos dourados e aura intensa, ele alcança um enorme aumento de força e velocidade, tornando-se capaz de enfrentar inimigos que antes pareciam invencíveis.</p>
+
+<h3>Goku super Saiyajin 2</h3>
+
+<img src="goku ssj 2 100.png" alt="goku sayajin 2">
+
+<p>Essa evolução do SSJ leva o poder de Goku a um novo nível. Seus cabelos ficam mais arrepiados, raios surgem em sua aura e sua energia de combate cresce drasticamente, refletindo sua incrível determinação em batalhas decisivas.</p>
+
+<h3>Super Saiyajin 3 (SSJ3)</h3>
+
+<img src="goku sayajin 3 100.png" alt="Goku sayajin 3">
+
+<p>Uma transformação rara e desgastante. Com cabelos longos e sobrancelhas ausentes, o SSJ3 concede a <mark>Goku uma força avassaladora</mark>. No entanto, consome muita energia, sendo usado apenas em momentos extremos.</p>
+
+
+Acesse meu canal no Youtube clicando No Meu nome <a href="https://www.youtube.com/@tio_samm1" target="_blank" rel="external noopener noreferrer">Tio sam</a>
+<hr>
+
+
+<a href="pagina 2/pagina 2.html" rel="next noopener noreferrer">2</a>
+<a href="pagina 2/pagina 3/Pagina 3.html" rel="next noreferrer noopener">3</a>
+
+
+</body>
+</html>
